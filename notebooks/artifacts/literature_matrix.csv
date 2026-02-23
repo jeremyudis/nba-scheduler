@@ -1,0 +1,6 @@
+id,title,year,method,fairness_metrics,nba_relevance,url
+sched-rr-2008,The Traveling Tournament Problem and Simulated Annealing,2008,metaheuristic,"travel, breaks, pattern equity",high,https://www.sciencedirect.com/topics/computer-science/traveling-tournament-problem
+sports-sched-survey-2016,A Survey of Sport Scheduling,2016,survey,"home/away balance, breaks, travel",high,https://link.springer.com/chapter/10.1007/978-3-319-26024-2_6
+nba-schedule-official-2023,How the NBA Schedule Is Made,2023,official process description,"rest, travel, national windows",very high,https://www.nba.com/news/how-nba-schedule-is-made-2023-24
+nba-cup-faq,NBA Cup / In-Season Tournament FAQ,2024,official format documentation,"80+2 schedule mechanics, cup windows",very high,https://www.nba.com/news/in-season-tournament-101
+league-release-2023,NBA Regular Season Schedule Release Notes,2023,official release,rest-disadvantage and back-to-back focus,very high,https://pr.nba.com/nba-releases-2023-24-regular-season-schedule/
