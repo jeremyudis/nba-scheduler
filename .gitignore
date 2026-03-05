@@ -48,3 +48,5 @@ Thumbs.db
 # Project specific
 data/raw/.http_cache/
 *.log
+.playwright-cli/
+output/playwright/

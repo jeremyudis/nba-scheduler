@@ -43,6 +43,20 @@ python3 scripts/run_all_notebooks.py
 python3 -m pytest
 ```
 
+## Run frontend visual desk
+
+Install web dependencies:
+
+```bash
+python3 -m pip install -e ".[web]"
+```
+
+Launch Streamlit app:
+
+```bash
+PYTHONPATH=src streamlit run src/nba_scheduler/frontend/app.py
+```
+
 ## Data layout
 - `data/external/teams.csv`: team metadata and coordinates.
 - `data/raw/schedule_<season>.csv`: game-level schedules and outcomes.
